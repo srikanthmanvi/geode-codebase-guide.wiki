@@ -1,4 +1,4 @@
-### Code launch points for `gfsh`
+#### Code launch points for `gfsh`
 
 The methods that handle the `gfsh` commands are annotated with `@CliCommand`. Searching geode codebase for `@CliCommand` should give the methods handling `gfsh` commands.  
 
